@@ -1,0 +1,2 @@
+Example of training a neural network for playing Poker, Blackjack, Tic-Tac-Toe. Genetic algorithms are used to train neural networks. Implementation is in Java. 
+Project page on my website: http://blog.livegig.ru/archives/2367
